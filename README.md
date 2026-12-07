@@ -147,17 +147,6 @@ Pair: `AUD / NZD` · Data: `2016-12-07` to `2026-12-07`
 
 ---
 
-## How to run
-
-```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
-pip install -r requirements.txt
-python FX_MeanReversion_Nithin.py
-```
-
-The script is split into `# %%` cells, so it also runs cell by cell in PyCharm, VS Code or Colab. Every chart is saved to `images/` automatically.
-
 ### Settings
 
 | Setting | Default | Meaning |
